@@ -1,0 +1,9 @@
+# data: too large for GitHub, and it's Kaggle's to distribute
+data/
+
+# virtual environment: anyone can rebuild it from requirements.txt
+.venv/
+
+# files generated automatically by Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
