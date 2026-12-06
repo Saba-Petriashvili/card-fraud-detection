@@ -47,3 +47,8 @@ traitlets==5.16.1
 typing_extensions==4.16.0
 tzdata==2026.6
 wcwidth==0.9.5
+
+python -m pip install jinja2
+python -m pip show jinja2
+python -m pip freeze | Out-File -Encoding utf8 requirements.txt
+
