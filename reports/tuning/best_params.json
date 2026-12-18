@@ -1,0 +1,20 @@
+{
+  "pr_auc": 0.9818125639357981,
+  "n_trees": 4117,
+  "settings": {
+    "learning_rate": 0.014778015520716352,
+    "num_leaves": 17,
+    "min_child_samples": 59,
+    "reg_lambda": 0.05296418713818932,
+    "colsample_bytree": 0.9448664109055321,
+    "subsample": 0.6077418454541672
+  },
+  "valid_results": {
+    "alerts": 1124,
+    "fraud_caught": 1110,
+    "fraud_money_caught_pct": 90.35961885581682,
+    "pr_auc": 0.9818125639357981,
+    "precision_pct": 98.75444839857651,
+    "recall_pct": 88.871096877502
+  }
+}
